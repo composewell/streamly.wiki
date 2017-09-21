@@ -57,6 +57,7 @@
 * https://en.wikipedia.org/wiki/Green_threads
 
 ## Distributed
+* [Making reliable distributed systems in the presence of software errors](http://erlang.org/download/armstrong_thesis_2003.pdf)
 * [Towards Haskell in the Cloud](https://www.microsoft.com/en-us/research/wp-content/uploads/2016/07/remote.pdf?from=http%3A%2F%2Fresearch.microsoft.com%2Fen-us%2Fum%2Fpeople%2Fsimonpj%2Fpapers%2Fparallel%2Fremote.pdf)
 * https://github.com/transient-haskell/transient/wiki/Transient-tutorial
 * http://haskell-distributed.github.io/wiki.html
