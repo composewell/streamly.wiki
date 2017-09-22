@@ -19,6 +19,8 @@
 * Parallel applicative?
 * Cancel dropped tasks (e.g. `take 1`)
 * Do we need a dual Alternative i.e. race or just use `take 1`?
+* Pause and resume using monad-recorder
+* Save internal buffered state during a pause?
 * Coalescing of tasks based on programmer defined criteria
     * Batching based on the target host
     * Batching/chunking for parallel/distributed execution
