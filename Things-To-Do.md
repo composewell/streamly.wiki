@@ -16,6 +16,7 @@
 ## Features
 * Cross thread recursion
 * Free applicative and Free Alternative
+* Parallel applicative?
 * Coalescing of tasks based on programmer defined criteria
     * Batching based on the target host
     * Batching/chunking for parallel/distributed execution
