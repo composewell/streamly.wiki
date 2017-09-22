@@ -1,6 +1,6 @@
 ## Documentation
 * Update documentation
-* Add a tutorial
+* Add a tutorial/user guide with detailed use cases, examples
 
 ## Examples
 * Update existing examples
