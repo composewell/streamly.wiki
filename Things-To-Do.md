@@ -25,6 +25,7 @@
 * Do we need a dual Alternative i.e. race or just use `take 1`?
 * Pause and resume using monad-recorder
 * Save internal buffered state during a pause?
+* an option to dequeue and run in batches instead of one at a time to reduce lock contention
 * Coalescing of tasks based on programmer defined criteria
     * Batching based on the target host
     * Batching/chunking for parallel/distributed execution
