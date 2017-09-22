@@ -7,6 +7,10 @@
 * Cover all main use cases and organize them systematically
 * Add some FRP/SDL examples/games
 
+## Testing
+* Test exception handling
+* 100% coverage
+
 ## APIs
 * Add missing APIs
 * foldr or Foldable instance
