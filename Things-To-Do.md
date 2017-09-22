@@ -41,4 +41,4 @@
 * `Automaton` instance for machines
 
 ## Refactoring
-* Create a foldr library like the foldl library to facilitate the upstream state passing across folded items. This should generalise the upstream context sharing as implemented in asyncly.
+* Use a foldr library (https://hackage.haskell.org/package/folds?) like the foldl library to facilitate the upstream state passing across folded items. This should generalise the upstream context sharing as implemented in asyncly.
