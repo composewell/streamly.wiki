@@ -1,9 +1,6 @@
-# Resources
-
-* [Monad Transformers for Backtracking Search](https://arxiv.org/pdf/1406.2058.pdf)
-
 ## General
 
+* [Monad Transformers for Backtracking Search](https://arxiv.org/pdf/1406.2058.pdf)
 * http://www.cse.chalmers.se/~rjmh/Papers/arrows.pdf Generalising Monads to Arrows
 
 ## Concurrent
