@@ -25,3 +25,6 @@
     * Control based on the level in the tree
     * Control based on the CPU/IO utilization based pacing
     * Utilize non-blocking IO
+
+## Refactoring
+* Create a foldr library like the foldl library to facilitate the upstream state passing across folded items. This should generalise the upstream context sharing as implemented in asyncly.
