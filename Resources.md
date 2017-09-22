@@ -16,6 +16,7 @@
 * [Stackless purescript](http://blog.functorial.com/posts/2015-07-31-Stackless-PureScript.html)
 * [Coroutine Pipelines](https://themonadreader.files.wordpress.com/2011/10/issue19.pdf) 
 * [Faster Coroutine Pipelines](http://spivey.oriel.ox.ac.uk/wiki2/images/a/a1/Copipes.pdf)
+* [Speeding up conduit](https://www.fpcomplete.com/blog/2014/08/iap-speeding-up-conduit)
 
 ## Distributed
 * [Making reliable distributed systems in the presence of software errors](http://erlang.org/download/armstrong_thesis_2003.pdf)
