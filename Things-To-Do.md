@@ -1,0 +1,27 @@
+## Documentation
+* Update documentation
+* Add a tutorial
+
+## Examples
+* Update existing examples
+* Cover all main use cases and organize them systematically
+* Add some FRP/SDL examples/games
+
+## APIs
+* Add missing APIs
+* foldr or Foldable instance
+* left fold function for use with the foldl library
+* zip API?
+
+## Features
+* Cross thread recursion
+* Free applicative and Free Alternative
+* Coalescing of tasks based on programmer defined criteria
+    * Batching based on the target host
+    * Batching/chunking for parallel/distributed execution
+    * Batching iterations
+* Controlled parallelism:
+    * Bounded push queue size and API for that
+    * Control based on the level in the tree
+    * Control based on the CPU/IO utilization based pacing
+    * Utilize non-blocking IO
