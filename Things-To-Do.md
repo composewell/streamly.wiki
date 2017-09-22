@@ -17,6 +17,8 @@
 * Cross thread recursion
 * Free applicative and Free Alternative
 * Parallel applicative?
+* Cancel dropped tasks (e.g. `take 1`)
+* Do we need a dual Alternative i.e. race or just use `take 1`?
 * Coalescing of tasks based on programmer defined criteria
     * Batching based on the target host
     * Batching/chunking for parallel/distributed execution
