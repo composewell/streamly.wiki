@@ -19,7 +19,7 @@
 
 ## Features
 * Cross thread recursion
-* Free applicative and Free Alternative
+* Free applicative and Free Alternative, batched Alternative (push scheduling instead of pull scheduling)
 * Parallel applicative?
 * Cancel dropped tasks (e.g. `take 1`)
 * Do we need a dual Alternative i.e. race or just use `take 1`?
