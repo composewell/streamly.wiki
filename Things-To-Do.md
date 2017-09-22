@@ -23,6 +23,7 @@
 * Write a parallel mergesort example, merging two infinite but sorted streams.
 * Other use cases of parallel stream merging, sampling, buffering
 * Free applicative and Free Alternative, batched Alternative (push scheduling instead of pull scheduling)
+* N-ary operations e.g. real balanced interleave
 * Cancel dropped tasks (e.g. `take 1`)
 * Do we need a Alternative that is dual to the current default i.e. race or just use `take 1`?
 * Pause and resume using monad-recorder
