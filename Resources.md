@@ -1,0 +1,28 @@
+# Resources
+
+* [Monad Transformers for Backtracking Search](https://arxiv.org/pdf/1406.2058.pdf)
+
+## General
+
+* http://www.cse.chalmers.se/~rjmh/Papers/arrows.pdf Generalising Monads to Arrows
+
+## Concurrent
+* https://en.wikipedia.org/wiki/Fork-join_model
+* https://en.wikipedia.org/wiki/Work_stealing
+* https://en.wikipedia.org/wiki/Task_parallelism
+* https://en.wikipedia.org/wiki/OpenMP
+* https://en.wikipedia.org/wiki/Cilk See the "see also" section on this page
+* https://en.wikipedia.org/wiki/Green_threads
+
+## Distributed
+* [Making reliable distributed systems in the presence of software errors](http://erlang.org/download/armstrong_thesis_2003.pdf)
+* [Towards Haskell in the Cloud](https://www.microsoft.com/en-us/research/wp-content/uploads/2016/07/remote.pdf?from=http%3A%2F%2Fresearch.microsoft.com%2Fen-us%2Fum%2Fpeople%2Fsimonpj%2Fpapers%2Fparallel%2Fremote.pdf)
+* https://github.com/transient-haskell/transient/wiki/Transient-tutorial
+* http://haskell-distributed.github.io/wiki.html
+* https://en.wikipedia.org/wiki/MapReduce
+
+## FRP
+* https://github.com/HeinrichApfelmus/frp-guides
+* [Push-Pull Functional Reactive Programming](http://conal.net/papers/push-pull-frp/push-pull-frp.pdf)
+* [Functional Reactive Programming, Refactored](http://www.cs.nott.ac.uk/~psxip1/papers/2016-HaskellSymposium-Perez-Barenz-Nilsson-FRPRefactored-short.pdf)
+* [Back to the Future: Time Travel in FRP](http://www.cs.nott.ac.uk/~psxip1/papers/2017-HaskellSymposium-Perez-BackToTheFuture-TimeTravelInFRP-latest.pdf)
