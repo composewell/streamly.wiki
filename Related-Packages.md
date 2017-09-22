@@ -1,5 +1,3 @@
-# Related Packages
-
 ## Non-determinism
 * https://hackage.haskell.org/package/list-t
 * https://hackage.haskell.org/package/list-transformer
