@@ -39,6 +39,7 @@
     * Utilize non-blocking IO
 * Explore `Kleisli Profunctor` and `Kleisli Arrow` instances
 * `Automaton` instance for machines
+* Interfacing with other streaming libraries
 
 ## Refactoring
 * Use a foldr library (https://hackage.haskell.org/package/folds?) like the foldl library to facilitate the upstream state passing across folded items. This should generalise the upstream context sharing as implemented in asyncly.
