@@ -11,6 +11,12 @@
 * https://en.wikipedia.org/wiki/Cilk See the "see also" section on this page
 * https://en.wikipedia.org/wiki/Green_threads
 
+## Streaming
+* [Coroutines for streaming](https://www.schoolofhaskell.com/school/to-infinity-and-beyond/pick-of-the-week/coroutines-for-streaming)
+* [Stackless purescript](http://blog.functorial.com/posts/2015-07-31-Stackless-PureScript.html)
+* [Coroutine Pipelines](https://themonadreader.files.wordpress.com/2011/10/issue19.pdf) 
+* [Faster Coroutine Pipelines](http://spivey.oriel.ox.ac.uk/wiki2/images/a/a1/Copipes.pdf)
+
 ## Distributed
 * [Making reliable distributed systems in the presence of software errors](http://erlang.org/download/armstrong_thesis_2003.pdf)
 * [Towards Haskell in the Cloud](https://www.microsoft.com/en-us/research/wp-content/uploads/2016/07/remote.pdf?from=http%3A%2F%2Fresearch.microsoft.com%2Fen-us%2Fum%2Fpeople%2Fsimonpj%2Fpapers%2Fparallel%2Fremote.pdf)
