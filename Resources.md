@@ -1,7 +1,8 @@
 ## General
 
 * [Monad Transformers for Backtracking Search](https://arxiv.org/pdf/1406.2058.pdf)
-* http://www.cse.chalmers.se/~rjmh/Papers/arrows.pdf Generalising Monads to Arrows
+* [Generalising Monads to Arrows](http://www.cse.chalmers.se/~rjmh/Papers/arrows.pdf)
+* [Monads, Kleisli Arrows, Comonads and other Rambling Thoughts](http://blog.sigfpe.com/2006/06/monads-kleisli-arrows-comonads-and.html)
 
 ## Concurrent
 * https://en.wikipedia.org/wiki/Fork-join_model
