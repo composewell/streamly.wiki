@@ -5,6 +5,7 @@
 * https://hackage.haskell.org/package/transformers-0.5.4.0/docs/Control-Monad-Trans-Select.html
 
 ## Streaming
+* https://hackage.haskell.org/package/streams
 * https://hackage.haskell.org/package/simple-conduit
 * https://hackage.haskell.org/package/streaming
 * https://hackage.haskell.org/package/conduit
