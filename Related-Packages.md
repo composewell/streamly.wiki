@@ -24,6 +24,7 @@
 * https://hackage.haskell.org/package/async
 * https://hackage.haskell.org/package/haxl
 * https://hackage.haskell.org/package/fraxl
+* https://hackage.haskell.org/package/free-concurrent
 * https://hackage.haskell.org/package/transient
 
 ## Distributed
