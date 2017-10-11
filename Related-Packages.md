@@ -41,3 +41,7 @@
 ## Web
 * https://hackage.haskell.org/package/axiom
 * https://hackage.haskell.org/package/reflex-dom
+
+## Folds
+* https://hackage.haskell.org/package/foldl
+* https://hackage.haskell.org/package/folds
