@@ -11,6 +11,7 @@
 * https://en.wikipedia.org/wiki/OpenMP
 * https://en.wikipedia.org/wiki/Cilk See the "see also" section on this page
 * https://en.wikipedia.org/wiki/Green_threads
+* [Fraxl: Abstracting Async.Concurrently](http://elvishjerricco.github.io/2016/09/17/abstracting-async-concurrently.html)
 
 ## Streaming
 * [Coroutines for streaming](https://www.schoolofhaskell.com/school/to-infinity-and-beyond/pick-of-the-week/coroutines-for-streaming)
