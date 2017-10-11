@@ -3,6 +3,7 @@
 * https://hackage.haskell.org/package/list-transformer
 * https://hackage.haskell.org/package/logict
 * https://hackage.haskell.org/package/transformers-0.5.4.0/docs/Control-Monad-Trans-Select.html
+* http://hackage.haskell.org/package/freer-effects NonDet effects
 
 ## Streaming
 * https://hackage.haskell.org/package/streams
