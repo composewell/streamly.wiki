@@ -13,8 +13,11 @@
 * https://hackage.haskell.org/package/pipes
 * https://hackage.haskell.org/package/pipes-async
 * https://hackage.haskell.org/package/pipes-concurrency
+* https://hackage.haskell.org/package/pipes-interleave
 * https://hackage.haskell.org/package/machines
 * https://hackage.haskell.org/package/concurrent-machines
+* http://hackage.haskell.org/package/io-streams
+* https://hackage.haskell.org/package/streaming-eversion
 
 ## Concurrency
 * https://hackage.haskell.org/package/async
