@@ -23,7 +23,7 @@ Programming Languages](http://convecs.inria.fr/people/Wendelin.Serwe/Pubs/lopstr
 * [Coroutines for streaming](https://www.schoolofhaskell.com/school/to-infinity-and-beyond/pick-of-the-week/coroutines-for-streaming)
 * [Stackless purescript](http://blog.functorial.com/posts/2015-07-31-Stackless-PureScript.html)
 * [Coroutine Pipelines](https://themonadreader.files.wordpress.com/2011/10/issue19.pdf) 
-* [Faster Coroutine Pipelines](http://spivey.oriel.ox.ac.uk/wiki2/images/a/a1/Copipes.pdf)
+* [Faster Coroutine Pipelines](https://dl.acm.org/ft_gateway.cfm?id=3110249&ftid=1902054&dwn=1&CFID=982135108&CFTOKEN=78426775)
 * [Speeding up conduit](https://www.fpcomplete.com/blog/2014/08/iap-speeding-up-conduit)
 
 ## Distributed
