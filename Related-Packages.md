@@ -47,3 +47,6 @@
 ## Folds
 * https://hackage.haskell.org/package/foldl
 * https://hackage.haskell.org/package/folds
+
+## Events
+* https://hackage.haskell.org/package/event-list
