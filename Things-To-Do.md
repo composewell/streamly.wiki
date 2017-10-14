@@ -15,11 +15,9 @@
 * Add missing APIs
 * foldr or Foldable instance
 * left fold function for use with the foldl library
-* zip API?
 
 ## Features
 * Cross thread recursion
-* Parallel applicative? 
 * Write a parallel mergesort example, merging two infinite but sorted streams.
 * Other use cases of parallel stream merging, sampling, buffering
 * Free applicative and Free Alternative, batched Alternative (push scheduling instead of pull scheduling)
@@ -28,7 +26,7 @@
 * Do we need a Alternative that is dual to the current default i.e. race or just use `take 1`?
 * Pause and resume using monad-recorder
 * Save internal buffered state during a pause?
-* An option to dequeue and run in batches instead of one at a time to reduce lock contention?
+* An option to dequeue work and run in batches instead of one at a time to reduce lock contention?
 * Scheduling: Coalescing of tasks based on programmer defined criteria
     * Batching based on the target host
     * Batching/chunking for parallel/distributed execution
@@ -42,6 +40,3 @@
 * `Automaton` instance for machines
 * Interfacing with other streaming libraries
 * Resource cleanup at exception
-
-## Refactoring
-* Use a foldr library (https://hackage.haskell.org/package/folds?) like the foldl library to facilitate the upstream state passing across folded items. This should generalise the upstream context sharing as implemented in asyncly.
