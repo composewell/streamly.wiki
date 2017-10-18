@@ -17,9 +17,16 @@
 * left fold function for use with the foldl library
 
 ## Features
+### High priority
 * Cross thread recursion
+* Test real parallel processing and scaling, investigate if any memory barriers are needed for CAS stuff.
+* Buffering, rate control: Bounded push queue size and API for that
+* Test exception handling, resource cleanup at exception
+* `Automaton` instance for machines
+* Cancel dropped tasks (e.g. after `take 1`)
+
+### Low priority
 * Use cases of parallel stream merging, sampling, buffering
-* Cancel dropped tasks (e.g. `take 1`)
 * Do we need a Alternative that is dual to the current default i.e. race or just use `take 1`?
 * Pause and resume using monad-recorder
 * Save internal buffered state during a pause?
@@ -31,10 +38,7 @@
     * Batching/chunking for parallel/distributed execution
     * Batching iterations
 * Controlled parallelism:
-    * Buffering: Bounded push queue size and API for that
     * Control based on the level in the tree
     * Control based on the CPU/IO utilization based pacing
     * Utilize non-blocking IO
-* Explore `Kleisli Profunctor` and `Kleisli Arrow` instances
-* `Automaton` instance for machines
-* Resource cleanup at exception
+* Explore `Kleisli Profunctor` and `Kleisli Arrow` instances?
