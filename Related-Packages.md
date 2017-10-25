@@ -49,5 +49,10 @@
 * https://hackage.haskell.org/package/foldl
 * https://hackage.haskell.org/package/folds
 
+## Resource Handling
+* http://hackage.haskell.org/package/resourcet
+* http://hackage.haskell.org/package/pipes-safe
+* http://hackage.haskell.org/package/streaming-with
+
 ## Events
 * https://hackage.haskell.org/package/event-list
