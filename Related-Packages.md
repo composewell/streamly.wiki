@@ -9,6 +9,7 @@
 * https://hackage.haskell.org/package/streams
 * https://hackage.haskell.org/package/simple-conduit
 * https://hackage.haskell.org/package/streaming
+* http://hackage.haskell.org/package/streaming-concurrency
 * https://hackage.haskell.org/package/conduit
 * https://hackage.haskell.org/package/stm-conduit
 * https://hackage.haskell.org/package/pipes
