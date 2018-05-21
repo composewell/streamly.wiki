@@ -1,4 +1,9 @@
+## Lists
+* https://hackage.haskell.org/package/base
+* http://hackage.haskell.org/package/dlist
+
 ## Non-determinism
+* https://hackage.haskell.org/package/pipes
 * https://hackage.haskell.org/package/list-t
 * https://hackage.haskell.org/package/list-transformer
 * https://hackage.haskell.org/package/logict
