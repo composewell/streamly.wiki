@@ -20,6 +20,7 @@
 * https://hackage.haskell.org/package/conduit
 * https://hackage.haskell.org/package/stm-conduit
 * https://hackage.haskell.org/package/pipes
+* http://hackage.haskell.org/package/pipes-group
 * https://hackage.haskell.org/package/pipes-async
 * https://hackage.haskell.org/package/pipes-concurrency
 * https://hackage.haskell.org/package/pipes-interleave
