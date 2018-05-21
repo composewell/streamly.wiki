@@ -11,10 +11,12 @@
 * http://hackage.haskell.org/package/freer-effects NonDet effects
 
 ## Streaming
+* https://hackage.haskell.org/package/vector
 * https://hackage.haskell.org/package/streams
 * https://hackage.haskell.org/package/simple-conduit
 * https://hackage.haskell.org/package/streaming
 * http://hackage.haskell.org/package/streaming-concurrency
+* https://hackage.haskell.org/package/streaming-eversion
 * https://hackage.haskell.org/package/conduit
 * https://hackage.haskell.org/package/stm-conduit
 * https://hackage.haskell.org/package/pipes
@@ -24,7 +26,6 @@
 * https://hackage.haskell.org/package/machines
 * https://hackage.haskell.org/package/concurrent-machines
 * http://hackage.haskell.org/package/io-streams
-* https://hackage.haskell.org/package/streaming-eversion
 
 ## Concurrency
 * https://hackage.haskell.org/package/async
