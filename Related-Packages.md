@@ -30,6 +30,7 @@
 
 ## Concurrency
 * http://hackage.haskell.org/package/parallel
+* http://hackage.haskell.org/package/monad-par
 * https://hackage.haskell.org/package/async
 * https://hackage.haskell.org/package/haxl
 * https://hackage.haskell.org/package/fraxl
