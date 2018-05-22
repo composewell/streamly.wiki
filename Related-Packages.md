@@ -29,6 +29,7 @@
 * http://hackage.haskell.org/package/io-streams
 
 ## Concurrency
+* http://hackage.haskell.org/package/parallel
 * https://hackage.haskell.org/package/async
 * https://hackage.haskell.org/package/haxl
 * https://hackage.haskell.org/package/fraxl
