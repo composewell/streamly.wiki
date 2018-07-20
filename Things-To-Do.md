@@ -1,4 +1,4 @@
-These are in addition the open issues:
+These are in addition to the open issues:
 
 ## Testing
 * ~100% coverage
