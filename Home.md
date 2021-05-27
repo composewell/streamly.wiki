@@ -1,1 +1,0 @@
-See the pages in the side box.
